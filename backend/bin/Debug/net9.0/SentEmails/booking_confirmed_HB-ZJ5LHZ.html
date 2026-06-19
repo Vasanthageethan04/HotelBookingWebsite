@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmed</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+            color: #1f2937;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border: 1px solid #e5e7eb;
+        }
+        .header {
+            background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+            padding: 30px;
+            text-align: center;
+            color: #ffffff;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .content {
+            padding: 30px;
+        }
+        .greeting {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .details-box {
+            background-color: #f9fafb;
+            border-radius: 8px;
+            padding: 20px;
+            border: 1px solid #f3f4f6;
+            margin-bottom: 25px;
+        }
+        .details-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            border-bottom: 1px dashed #e5e7eb;
+            padding-bottom: 8px;
+        }
+        .details-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+            margin-bottom: 0;
+        }
+        .label {
+            color: #6b7280;
+            font-weight: 500;
+        }
+        .value {
+            font-weight: 600;
+            color: #111827;
+        }
+        .highlight {
+            color: #0d9488;
+            font-size: 18px;
+            font-weight: 700;
+        }
+        .footer {
+            background-color: #f9fafb;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #9ca3af;
+            border-top: 1px solid #e5e7eb;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #0d9488;
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-weight: 600;
+            margin-top: 15px;
+            text-align: center;
+        }
+        .btn:hover {
+            background-color: #0f766e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>BOOKING CONFIRMED</h1>
+        </div>
+        <div class="content">
+            <div class="greeting">Hello Vasanth,</div>
+            <p>Thank you for choosing Trivago Premium. Your reservation has been successfully confirmed and your details are outlined below.</p>
+            
+            <div class="details-box">
+                <div class="details-row">
+                    <span class="label">Reservation Number:</span>
+                    <span class="value highlight">HB-ZJ5LHZ</span>
+                </div>
+                <div class="details-row">
+                    <span class="label">Hotel:</span>
+                    <span class="value">Skon Baga Bliss Hotel</span>
+                </div>
+                <div class="details-row">
+                    <span class="label">Room Type:</span>
+                    <span class="value">Standard Room</span>
+                </div>
+                <div class="details-row">
+                    <span class="label">Check-In Date:</span>
+                    <span class="value">June 04, 2026</span>
+                </div>
+                <div class="details-row">
+                    <span class="label">Check-Out Date:</span>
+                    <span class="value">June 05, 2026</span>
+                </div>
+                <div class="details-row">
+                    <span class="label">Guest Name:</span>
+                    <span class="value">Vasanth</span>
+                </div>
+                <div class="details-row">
+                    <span class="label">Guest Email:</span>
+                    <span class="value">geethansudhi@gmail.com</span>
+                </div>
+                <div class="details-row">
+                    <span class="label">Total Price Paid:</span>
+                    <span class="value highlight">$72.00</span>
+                </div>
+            </div>
+
+            <p>Please keep this email for your reference. If you need to make changes or cancel your booking, please log in to your account or contact our support team.</p>
+            
+            <div style="text-align: center;">
+                <a href="#" class="btn">Manage Your Reservation</a>
+            </div>
+        </div>
+        <div class="footer">
+            &copy; 2026 Trivago Premium. All rights reserved. <br>
+            This is an automated booking confirmation email.
+        </div>
+    </div>
+</body>
+</html>
